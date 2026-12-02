@@ -1,3 +1,5 @@
+![Burhan Ahmad - Software Engineering Student and Full-Stack Developer](assets/banner.png)
+
 <div align="center">
 
 # Burhan Ahmad
