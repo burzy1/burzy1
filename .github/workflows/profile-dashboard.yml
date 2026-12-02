@@ -1,0 +1,47 @@
+name: Refresh profile dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-dashboard.yml'
+      - 'scripts/profile_dashboard.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'burhanahmad878/burhanahmad878'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Generate graphics
+        id: render
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          python3 scripts/profile_dashboard.py
+          code=$?
+          set -e
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          echo "result=$code" >> "$GITHUB_OUTPUT"
+      - name: Publish changed graphics
+        run: |
+          git add assets/premium/overview.svg assets/premium/languages.svg assets/premium/contributions.svg assets/premium/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public profile analytics'
+          git push origin HEAD:main
+      - name: Report incomplete contribution refresh
+        if: steps.render.outputs.result == '2'
+        run: |
+          echo '::warning::Contribution API unavailable. Previous contribution graphics retained; public repository graphics refreshed.'

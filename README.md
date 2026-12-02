@@ -1,44 +1,67 @@
-![Burhan Ahmad - Software Engineering Student and Full-Stack Developer](assets/banner.png)
+<p align="center"><img src="assets/premium/banner.svg" width="100%" alt="Burhan Ahmad — Software Engineering Student and Full-Stack Developer" /></p>
 
 <div align="center">
 
-# Burhan Ahmad
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/burhan-ahmad-9b1949333/) [![Email](https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:burhanahmadcase@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/burhanahmad878?tab=repositories)
 
-**Software Engineering Student · Full-Stack Developer**
-
-Building database-driven web applications, secure workflows and practical AI integrations.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/burhan-ahmad-9b1949333/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail)](mailto:burhanahmadcase@gmail.com)
+**Building database-driven applications, secure workflows and practical AI integrations.**
 
 </div>
 
-## Selected products
+## 01 / Engineering profile
+
+BS Software Engineering student at Sir Syed CASE Institute of Technology, Islamabad (2024–2028, expected). My focus is full-stack development, relational database design, software architecture, testing and responsible AI integration. Open to internships and collaborative projects.
+
+## 02 / Selected software products
 
 | Product | Engineering focus | Status |
-|---|---|---|
-| Medivora HMS | Hospital administration, seven user roles, appointments, pharmacy, billing and analytics. Laravel, React, TypeScript, MySQL. | v4.0.0 · 47 local tests, 217 assertions passed · private source · deployment pending |
-| Burhan Car Rental | Vehicle discovery, booking and availability management, coupons and Gemini-assisted recommendations. Laravel, MySQL. | Private source · ongoing refinement |
-| DeveloperPortfolio | Portfolio, case studies, media library, content administration and analytics. Laravel, React, Inertia, TypeScript, MySQL. | In development |
+| :--- | :--- | :--- |
+| **Medivora HMS** | Hospital administration, seven roles, appointments, pharmacy, billing and analytics. Laravel · React · TypeScript · MySQL | v4.0.0 · 47 local tests / 217 assertions passed · private source · deployment pending |
+| **Burhan Car Rental** | Vehicle discovery, availability, bookings, coupons and Gemini-assisted recommendations. Laravel · MySQL | Private source · ongoing refinement |
+| **DeveloperPortfolio** | Portfolio, case studies, media library, content administration and analytics. Laravel · React · Inertia · TypeScript · MySQL | In development |
 
-## Selected public work
+## 03 / Technology toolkit
+
+**Full-stack development**
+
+[![Web stack](https://skillicons.dev/icons?i=laravel,php,react,ts,js,html,css,tailwind,mysql&theme=dark)](https://skillicons.dev)
+
+**Programming and tools**
+
+[![Programming tools](https://skillicons.dev/icons?i=python,cpp,dart,flutter,git,github,vscode,vite&theme=dark)](https://skillicons.dev)
+
+Laravel · React · TypeScript · PHP · MySQL · Python · C++ · Git · Inertia.js · Gemini integration · Flutter (learning)
+
+## 04 / GitHub analytics
+
+![Public repository metrics](assets/premium/overview.svg)
+
+![Programming language distribution](assets/premium/languages.svg)
+
+![Contribution calendar and streaks](assets/premium/contributions.svg)
+
+![Weekly contribution activity graph](assets/premium/activity.svg)
+
+<sub>Generated from GitHub API data by the [profile dashboard workflow](https://github.com/burhanahmad878/burhanahmad878/actions/workflows/profile-dashboard.yml). Public repository language bytes are not a measure of proficiency. Contribution counts depend on GitHub's visible calendar. Charts refresh daily when Actions runs successfully.</sub>
+
+## 05 / Public project collection
 
 | Repository | Focus |
-|---|---|
+| :--- | :--- |
 | [Gradebook Service](https://github.com/burhanahmad878/gradebook-service) | Python backend engineering |
 | [Advanced JavaScript Quiz App](https://github.com/burhanahmad878/advanced-javascript-quiz-app) | Interactive web development |
 | [Hospital Management System](https://github.com/burhanahmad878/Hospital-Management-System) | C++ academic application |
 | [Hotel Room Management System](https://github.com/burhanahmad878/Hotel-Room-Management-System-C-) | Object-oriented programming |
-| [Software Construction Lab](https://github.com/burhanahmad878/software-construction-lab) | Software construction practice |
-| [QR Code Generator](https://github.com/burhanahmad878/qr-code-generator-html-css-js) | JavaScript web utility |
+| [Software Construction Lab](https://github.com/burhanahmad878/software-construction-lab) | Software construction and testing |
+| [QR Code Generator](https://github.com/burhanahmad878/qr-code-generator-html-css-js) | JavaScript utility |
 
-## Technical toolkit
+## 06 / Engineering interests
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+- Layered architecture, MVC, SOLID and design patterns
+- Relational modeling, normalization and database-driven applications
+- Authentication, authorization and automated regression testing
+- Practical AI integration and application deployment
 
-## Education and engineering interests
+---
 
-BS Software Engineering — Sir Syed CASE Institute of Technology, Islamabad (2024–2028, expected).
-
-Full-stack development · relational database design · software architecture · authentication and authorization · automated testing · AI integration.
-
-Open to internships and collaborative software projects.
+<p align="center"><strong>Learn continuously. Build responsibly. Improve consistently.</strong></p>
